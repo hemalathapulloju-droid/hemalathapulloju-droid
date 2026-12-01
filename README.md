@@ -49,6 +49,36 @@ Final-year **B.Tech Computer Science (AI & ML)** student at **St. Peter's Engine
 
 # 🚀 Featured Projects
 
+**PRAJANIX – AI-Powered Unified Civic & Ration Management Platform**
+
+**Python • Django 5 • Django REST Framework • PostgreSQL • Celery • Redis • TensorFlow/Keras • Leaflet • OpenStreetMap • Bootstrap 5**
+**
+AI-integrated civic technology platform designed to digitize public service delivery, streamline ration distribution, and improve administrative transparency through automation, geospatial services, and intelligent data processing.
+
+Key Features:
+- Seven dedicated role-based dashboards — Citizen, Ration Card Holder, Admin, Officer, Commissioner, Delivery Agent, and Ration Shop Owner.
+- Civic complaint registration with GPS-based location tracking and image uploads.
+- Duplicate complaint detection, upvoting, SLA monitoring, and automated escalation.
+- Ration card registration, household management, shop inventory, and product ordering.
+- UPI QR-based payments with secure HMAC-SHA256 webhook verification.
+- Delivery management with OTP-based verification and pickup options.
+- CNN-based complaint severity classification using labelled image datasets.
+- LSTM-based demand forecasting using real paid-order history.
+- Route optimisation using Nearest Neighbour and 2-opt algorithms.
+- Interactive maps with Leaflet, OpenStreetMap, and GeoJSON ward boundaries.
+- Background task automation using Celery and Redis.
+- AES-GCM encrypted offline request storage and audit logging.
+- Automated test coverage for authentication, permissions, complaints, payments, inventory, and delivery workflows.
+System Architecture
+Users → Django Backend → Django REST APIs → PostgreSQL → Celery/Redis → AI/ML & Geospatial Services
+
+Technical Highlights
+- Designed a multi-role backend architecture with role-based access control.
+- Developed REST APIs and relational database workflows.
+- Integrated AI/ML training pipelines for complaint classification and demand prediction.
+- Implemented secure payment verification and automated background processing.
+- Built offline-first request handling and administrative monitoring capabilities.
+
 ## 🚦 Traffic Violation Detection System
 
 **Python • YOLO • OpenCV • OCR • Flask • MySQL**
