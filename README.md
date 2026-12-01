@@ -4,7 +4,7 @@
 
 Final-year **B.Tech Computer Science (AI & ML)** student at **St. Peter's Engineering College**, passionate about building practical software systems and AI-powered solutions.
 
-🎓 **CGPA: 9.12/10**
+🎓 **CGPA: 9.2/10**
 📍 Hyderabad, India
 💼 Aspiring **SDE-I / Software Engineer**
 
@@ -241,7 +241,7 @@ May 2021
 
 I'm interested in **Software Engineering, SDE, AI/ML and Graduate Software Engineer opportunities**.
 
-📧 **Email:** [hemalathapulloju279@gmail.com](mailto:hemalathapulloju279@gmail.com)
+📧 **Email:** [hemalathapulloju@gmail.com](mailto:hemalathapulloju@gmail.com)
 
 🔗 **LinkedIn:** [https://www.linkedin.com/in/hemalatha-pulloju/]
 
